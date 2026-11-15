@@ -7,6 +7,7 @@
  *  3. Fleet console mirror: status filters, search, map pins, threshold table, KPIs, ticker
  *  4. Field app mockup: alert acknowledgement and QR provisioning demo
  *  5. Solutions role tabs, marquee pause controls, reveal-on-scroll
+ *  6. Community videos: click-to-load YouTube embeds
  *
  * Depends on scripts/i18n.js (window.IceTrackI18n) and re-renders on `icetrack:langchange`.
  */
@@ -172,7 +173,7 @@
       { rootMargin: '-45% 0px -50% 0px' }
     );
 
-    ['top', 'solutions', 'features', 'about', 'hardware', 'get-started'].forEach((id) => {
+    ['top', 'solutions', 'features', 'about', 'hardware', 'community', 'get-started'].forEach((id) => {
       const section = document.getElementById(id);
       if (section) observer.observe(section);
     });
@@ -576,6 +577,27 @@
   };
 
   /* ------------------------------------------------------------------
+   * 6. Community videos — the YouTube player loads only after the visitor presses play
+   * ------------------------------------------------------------------ */
+  const initVideos = () => {
+    $$('[data-video-id]').forEach((button) => {
+      button.addEventListener('click', () => {
+        const id = button.getAttribute('data-video-id');
+        if (!/^[\w-]{11}$/.test(id)) return;
+        const frame = document.createElement('iframe');
+        frame.className = 'video__frame';
+        frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+        frame.title = t(button.getAttribute('data-video-title'));
+        frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        frame.referrerPolicy = 'strict-origin-when-cross-origin';
+        frame.allowFullscreen = true;
+        button.replaceWith(frame);
+        frame.focus();
+      });
+    });
+  };
+
+  /* ------------------------------------------------------------------
    * Clock loop (paused while the tab is hidden)
    * ------------------------------------------------------------------ */
   const clocks = $$('[data-clock]');
@@ -626,6 +648,7 @@
   initTabs();
   initMarquees();
   initReveal();
+  initVideos();
 
   renderClocks();
   renderAll();

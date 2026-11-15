@@ -35,6 +35,7 @@
           <li><a class="site-nav__link" href="#features" data-nav-link><span class="site-nav__num num" aria-hidden="true">02</span><span data-i18n="nav.features">Features</span></a></li>
           <li><a class="site-nav__link" href="#about" data-nav-link><span class="site-nav__num num" aria-hidden="true">03</span><span data-i18n="nav.about">Mission &amp; Vision</span></a></li>
           <li><a class="site-nav__link" href="#hardware" data-nav-link><span class="site-nav__num num" aria-hidden="true">04</span><span data-i18n="nav.hardware">IoT Hardware</span></a></li>
+          <li><a class="site-nav__link" href="#community" data-nav-link><span class="site-nav__num num" aria-hidden="true">05</span><span data-i18n="nav.community">Community</span></a></li>
         </ul>
         <div class="site-nav__ctas">
           <a class="btn btn--secondary" href="#get-started">
@@ -42,7 +43,7 @@
             <span class="label-full" data-i18n="cta.fieldApp">Download Field App</span>
             <span class="label-short" data-i18n="cta.fieldAppShort">Field App</span>
           </a>
-          <a class="btn btn--primary" href="#get-started">
+          <a class="btn btn--primary" href="https://frontend-ice-track-io-t-tan.vercel.app/">
             <svg class="icon" aria-hidden="true"><use href="public/assets/icons/sprite.svg#icon-device-desktop"></use></svg>
             <span class="label-full" data-i18n="cta.console">Web Console Sign In</span>
             <span class="label-short" data-i18n="cta.consoleShort">Sign In</span>
@@ -665,6 +666,67 @@
       </div>
     </section>
 
+    <!-- ===================================================== 05 COMMUNITY -->
+    <section class="section community" id="community" aria-labelledby="community-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="eyebrow"><span class="eyebrow__num num">05</span><span class="eyebrow__rule" aria-hidden="true"></span><span data-i18n="community.eyebrow">Community</span></p>
+          <h2 class="h2" id="community-title" data-i18n="community.title">See IceTrack in Action and Meet the People Behind It</h2>
+          <p class="section-lead" data-i18n="community.lead">Watch how the platform works end to end, and get to know the team building it.</p>
+        </div>
+
+        <!-- About the Product -->
+        <article class="media-row media-row--video-first reveal" aria-labelledby="about-product-title">
+          <div class="media-row__text">
+            <span class="chip" data-i18n="community.productTag">Product Tour</span>
+            <h3 class="media-row__title" id="about-product-title" data-i18n="community.productTitle">About the Product</h3>
+            <p class="media-row__lead" data-i18n="community.productLead">Discover how IceTrack turns raw temperature readings into decisions — from the sensor probe to the alert on your phone.</p>
+            <ul class="checklist media-row__list" role="list">
+              <li><svg class="icon" aria-hidden="true"><use href="public/assets/icons/sprite.svg#icon-circle-check"></use></svg><span data-i18n-html="community.p1"><strong>Live telemetry:</strong> every cold room and freezer sampled every 30 seconds.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="public/assets/icons/sprite.svg#icon-circle-check"></use></svg><span data-i18n-html="community.p2"><strong>Automated alerts:</strong> push, SMS and webhook escalation when a threshold drifts.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="public/assets/icons/sprite.svg#icon-circle-check"></use></svg><span data-i18n-html="community.p3"><strong>Web console:</strong> fleet overview, thresholds and energy use across every branch.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="public/assets/icons/sprite.svg#icon-circle-check"></use></svg><span data-i18n-html="community.p4"><strong>Field app:</strong> acknowledge alerts and provision sensors by QR code on site.</span></li>
+            </ul>
+            <a class="media-row__link" href="https://youtu.be/Zc5sQSHoAks" target="_blank" rel="noopener">
+              <span data-i18n="community.watch">Watch on YouTube</span>
+              <svg class="icon" aria-hidden="true"><use href="public/assets/icons/sprite.svg#icon-external-link"></use></svg>
+            </a>
+          </div>
+          <div class="video">
+            <!-- Click-to-load: the YouTube player is only requested once the visitor presses play. -->
+            <button type="button" class="video__facade" data-video-id="Zc5sQSHoAks" data-video-title="community.productVideo" aria-label="Play video: IceTrack product walk-through" data-i18n-attr="aria-label:community.productPlay">
+              <img class="video__poster" src="public/assets/images/product-video-thumbnail.svg" alt="" width="480" height="360" loading="lazy" decoding="async">
+              <span class="video__caption"><span class="video__caption-icon" aria-hidden="true"><svg class="icon"><use href="public/assets/icons/sprite.svg#icon-player-play"></use></svg></span><span data-i18n="community.productVideo">IceTrack — product walk-through</span></span>
+              <span class="video__play" aria-hidden="true"><svg class="icon"><use href="public/assets/icons/sprite.svg#icon-player-play"></use></svg></span>
+              <span class="video__mark" aria-hidden="true"><svg class="icon"><use href="public/assets/icons/sprite.svg#icon-snowflake"></use></svg>IceTrack</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- About the Team -->
+        <article class="media-row reveal" aria-labelledby="about-team-title">
+          <div class="media-row__text">
+            <span class="chip" data-i18n="community.teamTag">Our Team</span>
+            <h3 class="media-row__title" id="about-team-title" data-i18n="community.teamTitle">About the Team</h3>
+            <p class="media-row__lead" data-i18n="community.teamLead">Meet the people behind IceTrack: who we are, how we work and why we chose to take on the cold chain.</p>
+            <ul class="checklist media-row__list" role="list">
+              <li><svg class="icon" aria-hidden="true"><use href="public/assets/icons/sprite.svg#icon-circle-check"></use></svg><span data-i18n-html="community.t1"><strong>Who we are:</strong> the people building the platform.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="public/assets/icons/sprite.svg#icon-circle-check"></use></svg><span data-i18n-html="community.t2"><strong>How we work:</strong> the roles and process behind every release.</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="public/assets/icons/sprite.svg#icon-circle-check"></use></svg><span data-i18n-html="community.t3"><strong>Why cold chain:</strong> the problem that got us started.</span></li>
+            </ul>
+          </div>
+          <div class="video">
+            <button type="button" class="video__facade" data-video-id="eaGIYadO0rY" data-video-title="community.teamVideo" aria-label="Play video: IceTrack meet the team" data-i18n-attr="aria-label:community.teamPlay">
+              <img class="video__poster" src="public/assets/images/team-video-thumbnail.svg" alt="" width="480" height="360" loading="lazy" decoding="async">
+              <span class="video__caption"><span class="video__caption-icon" aria-hidden="true"><svg class="icon"><use href="public/assets/icons/sprite.svg#icon-player-play"></use></svg></span><span data-i18n="community.teamVideo">IceTrack — meet the team</span></span>
+              <span class="video__play" aria-hidden="true"><svg class="icon"><use href="public/assets/icons/sprite.svg#icon-player-play"></use></svg></span>
+              <span class="video__mark" aria-hidden="true"><svg class="icon"><use href="public/assets/icons/sprite.svg#icon-snowflake"></use></svg>IceTrack</span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <!-- ===================================================== DUAL-PATH CLOSING BANNER -->
     <section class="section get-started" id="get-started" aria-labelledby="get-started-title">
       <div class="container">
@@ -676,7 +738,7 @@
               <p class="cta-banner__label label"><span class="num">A</span> · <span data-i18n="banner.opsLabel">Operations Path</span></p>
               <h3 class="cta-banner__title" data-i18n="banner.opsTitle">Managing Commercial Refrigeration?</h3>
               <p class="cta-banner__text" data-i18n="banner.opsText">Centralize multi-site telemetry, compliance records and alert routing in one web platform.</p>
-              <a class="btn btn--white btn--lg btn--wrap" href="#">
+              <a class="btn btn--white btn--lg btn--wrap" href="https://frontend-ice-track-io-t-tan.vercel.app/">
                 <svg class="icon" aria-hidden="true"><use href="public/assets/icons/sprite.svg#icon-device-desktop"></use></svg>
                 <span data-i18n="banner.opsCta">Register Facility (Web Platform)</span>
               </a>
@@ -717,7 +779,7 @@
           <div class="footer-col">
             <h2 class="footer-col__title label" data-i18n="footer.platform">Platform</h2>
             <ul role="list">
-              <li><a href="#hardware" data-i18n="footer.webConsole">Web Console</a></li>
+              <li><a href="https://frontend-ice-track-io-t-tan.vercel.app/" data-i18n="footer.webConsole">Web Console</a></li>
               <li><a href="#hardware" data-i18n="footer.fieldApp">Field Mobile App</a></li>
               <li><a href="#hardware" data-i18n="footer.provisioning">Sensor Provisioning</a></li>
               <li><a href="#hardware" data-i18n="footer.gateways">Edge Gateways</a></li>
@@ -736,6 +798,7 @@
             <ul role="list">
               <li><a href="#about" data-i18n="footer.mission">Mission &amp; Vision</a></li>
               <li><a href="#features" data-i18n="footer.capabilities">Core Capabilities</a></li>
+              <li><a href="#community" data-i18n="nav.community">Community</a></li>
               <li><a href="#get-started" data-i18n="footer.contact">Contact Sales</a></li>
               <li><a href="#" data-i18n="footer.status">System Status</a></li>
             </ul>
