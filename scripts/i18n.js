@@ -349,6 +349,18 @@
       'footer.cookies': 'Cookie Preferences',
       'footer.security': 'Security',
       'footer.accessibility': 'Accessibility',
+
+      // Legal documents
+      'legal.home': 'IceTrack — home',
+      'legal.nav': 'Legal documents',
+      'legal.privacy.metaTitle': 'Privacy Policy — IceTrack',
+      'legal.privacy.metaDescription': 'How IceTrack processes the personal data of owners and technicians.',
+      'legal.terms.metaTitle': 'Terms of Service — IceTrack',
+      'legal.terms.metaDescription': 'Terms of use of the IceTrack platform.',
+      'legal.dpa.metaTitle': 'Data Processing Agreement — IceTrack',
+      'legal.dpa.metaDescription': 'How IceTrack processes personal data on behalf of owners.',
+      'legal.compliance.metaTitle': 'Compliance Center — IceTrack',
+      'legal.compliance.metaDescription': 'IceTrack compliance with Law 29733 and its security measures.',
     },
 
     es: {
@@ -675,6 +687,18 @@
       'footer.cookies': 'Preferencias de Cookies',
       'footer.security': 'Seguridad',
       'footer.accessibility': 'Accesibilidad',
+
+      // Documentos legales
+      'legal.home': 'IceTrack — inicio',
+      'legal.nav': 'Documentos legales',
+      'legal.privacy.metaTitle': 'Política de privacidad — IceTrack',
+      'legal.privacy.metaDescription': 'Cómo IceTrack trata los datos personales de propietarios y técnicos.',
+      'legal.terms.metaTitle': 'Términos del servicio — IceTrack',
+      'legal.terms.metaDescription': 'Condiciones de uso de la plataforma IceTrack.',
+      'legal.dpa.metaTitle': 'Acuerdo de tratamiento de datos — IceTrack',
+      'legal.dpa.metaDescription': 'Cómo IceTrack trata datos personales por cuenta de los propietarios.',
+      'legal.compliance.metaTitle': 'Centro de cumplimiento — IceTrack',
+      'legal.compliance.metaDescription': 'Cumplimiento de la Ley 29733 y medidas de seguridad de IceTrack.',
     },
   };
 
