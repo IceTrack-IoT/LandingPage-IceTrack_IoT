@@ -81,7 +81,7 @@
       'tel.synced': 'Synced {ago} ago',
       'unit.seconds': '{n}s',
 
-      'scenario.normal.badge': 'Online (MQTT / BLE)',
+      'scenario.normal.badge': 'Online (Wi-Fi)',
       'scenario.normal.kpi': 'Live Cabinet Temperature',
       'scenario.normal.load': 'Load',
       'scenario.normal.alerts': 'Active Thermal Alerts',
@@ -200,7 +200,7 @@
       'hw.probesTitle': 'Industrial Sensor Probes',
       'hw.probesText': 'PT100, NTC and OEM controller inputs sampled every 30 seconds.',
       'hw.gatewayTitle': 'Edge Gateways',
-      'hw.gatewayText': 'MQTT / BLE uplink with local offline caching when the network drops.',
+      'hw.gatewayText': 'Wi-Fi uplink with local offline caching when the network drops.',
       'hw.qrTitle': 'Instant QR Provisioning',
       'hw.qrText': 'Scan a probe\'s QR code to pair it with an asset — no manual setup.',
 
@@ -419,7 +419,7 @@
       'tel.synced': 'Sincronizado hace {ago}',
       'unit.seconds': '{n} s',
 
-      'scenario.normal.badge': 'En Línea (MQTT / BLE)',
+      'scenario.normal.badge': 'En Línea (Wi-Fi)',
       'scenario.normal.kpi': 'Temperatura de Cámara en Vivo',
       'scenario.normal.load': 'Carga',
       'scenario.normal.alerts': 'Alertas Térmicas Activas',
@@ -538,7 +538,7 @@
       'hw.probesTitle': 'Sondas Industriales',
       'hw.probesText': 'Entradas PT100, NTC y de controladores OEM muestreadas cada 30 segundos.',
       'hw.gatewayTitle': 'Gateways Edge',
-      'hw.gatewayText': 'Enlace MQTT / BLE con almacenamiento local cuando se cae la red.',
+      'hw.gatewayText': 'Enlace Wi-Fi con almacenamiento local cuando se cae la red.',
       'hw.qrTitle': 'Aprovisionamiento QR Instantáneo',
       'hw.qrText': 'Escanee el código QR de una sonda para vincularla a un activo, sin configuración manual.',
 
