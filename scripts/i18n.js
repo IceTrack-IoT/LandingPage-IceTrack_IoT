@@ -361,6 +361,8 @@
       'legal.dpa.metaDescription': 'How IceTrack processes personal data on behalf of owners.',
       'legal.compliance.metaTitle': 'Compliance Center — IceTrack',
       'legal.compliance.metaDescription': 'IceTrack compliance with Law 29733 and its security measures.',
+      'app.metaTitle': 'Mobile App for Technicians — IceTrack',
+      'app.metaDescription': 'Scan the QR code to download the IceTrack mobile app for technicians.',
     },
 
     es: {
@@ -699,6 +701,8 @@
       'legal.dpa.metaDescription': 'Cómo IceTrack trata datos personales por cuenta de los propietarios.',
       'legal.compliance.metaTitle': 'Centro de cumplimiento — IceTrack',
       'legal.compliance.metaDescription': 'Cumplimiento de la Ley 29733 y medidas de seguridad de IceTrack.',
+      'app.metaTitle': 'App Móvil para Técnicos — IceTrack',
+      'app.metaDescription': 'Escanee el código QR para descargar la app móvil de IceTrack para técnicos.',
     },
   };
 

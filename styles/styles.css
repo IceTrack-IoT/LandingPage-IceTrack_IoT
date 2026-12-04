@@ -3324,6 +3324,25 @@ html[lang="en"] [data-lang-content="es"] { display: none; }
 }
 .legal-footer p { margin: 0; }
 
+.app-qr {
+  display: block;
+  width: min(100%, 260px);
+  height: auto;
+  margin: 24px 0;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+.app-download {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: var(--color-text-inverse);
+  font-weight: 600;
+  text-decoration: none;
+}
+.app-download:hover { background: var(--color-primary-dark); }
+
 /* --------------------------------------------------------------------------
    Print
    -------------------------------------------------------------------------- */
