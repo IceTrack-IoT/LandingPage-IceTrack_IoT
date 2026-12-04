@@ -196,7 +196,6 @@
     alertsText: $('[data-tel-alerts-text]'),
     alertsIcon: $('[data-tel-alerts-icon]'),
     sync: $('[data-tel-sync]'),
-    ghost: $('[data-ghost-temp]'),
     spark: {
       band: $('[data-spark-band]'),
       upper: $('[data-spark-upper]'),
@@ -211,7 +210,6 @@
 
   const renderTemperature = () => {
     if (tel.temp) tel.temp.textContent = fmtTemp(state.temp);
-    if (tel.ghost) tel.ghost.textContent = `${state.temp.toFixed(1)}°`;
   };
 
   const renderSync = () => {

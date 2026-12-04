@@ -733,21 +733,6 @@ button {
   background-size: 40px 40px;
 }
 
-.hero__ghost {
-  position: absolute;
-  left: -12px;
-  bottom: -0.18em;
-  z-index: 0;
-  font-size: clamp(120px, 22vw, 340px);
-  line-height: 1;
-  letter-spacing: -0.04em;
-  white-space: nowrap;
-  color: transparent;
-  -webkit-text-stroke: 1.5px rgba(124, 196, 245, 0.13);
-  pointer-events: none;
-  user-select: none;
-}
-
 .hero__inner {
   position: relative;
   z-index: 1;
@@ -3346,8 +3331,7 @@ html[lang="en"] [data-lang-content="es"] { display: none; }
   .site-header,
   .ticker,
   .marquee__toggle,
-  .telemetry__sim,
-  .hero__ghost { display: none !important; }
+  .telemetry__sim { display: none !important; }
   .hero { background: none; color: var(--color-text-main); }
   .hero__title,
   .hero__lead { color: var(--color-text-main); }
